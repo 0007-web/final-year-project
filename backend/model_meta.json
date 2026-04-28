@@ -1,0 +1,147 @@
+{
+  "trained_rows": 368,
+  "metrics": {
+    "mae": 4.350553362614511,
+    "rmse": 5.300863330835865,
+    "r2": 0.874157628161045
+  },
+  "feature_importance": [
+    {
+      "feature": "num__trap_count_roll3",
+      "importance": 543.0
+    },
+    {
+      "feature": "num__trap_count_lag2",
+      "importance": 398.0
+    },
+    {
+      "feature": "num__pesticide_usage",
+      "importance": 378.0
+    },
+    {
+      "feature": "num__trap_count_lag1",
+      "importance": 344.0
+    },
+    {
+      "feature": "num__wind_speed_lag3",
+      "importance": 315.0
+    },
+    {
+      "feature": "num__temperature",
+      "importance": 246.0
+    },
+    {
+      "feature": "num__wind_speed",
+      "importance": 229.0
+    },
+    {
+      "feature": "num__rainfall",
+      "importance": 225.0
+    },
+    {
+      "feature": "num__rainfall_lag2",
+      "importance": 217.0
+    },
+    {
+      "feature": "num__wind_speed_lag2",
+      "importance": 214.0
+    },
+    {
+      "feature": "num__rainfall_lag3",
+      "importance": 212.0
+    },
+    {
+      "feature": "num__wind_speed_roll7",
+      "importance": 201.0
+    },
+    {
+      "feature": "num__humidity",
+      "importance": 200.0
+    },
+    {
+      "feature": "num__humidity_lag3",
+      "importance": 199.0
+    },
+    {
+      "feature": "num__trap_count_roll7",
+      "importance": 181.0
+    },
+    {
+      "feature": "num__trap_count_lag3",
+      "importance": 180.0
+    },
+    {
+      "feature": "num__temperature_lag3",
+      "importance": 170.0
+    },
+    {
+      "feature": "num__rainfall_roll7",
+      "importance": 166.0
+    },
+    {
+      "feature": "num__rainfall_lag1",
+      "importance": 161.0
+    },
+    {
+      "feature": "num__humidity_roll3",
+      "importance": 157.0
+    },
+    {
+      "feature": "num__humidity_lag1",
+      "importance": 147.0
+    },
+    {
+      "feature": "num__wind_speed_roll3",
+      "importance": 147.0
+    },
+    {
+      "feature": "num__wind_speed_lag1",
+      "importance": 140.0
+    },
+    {
+      "feature": "num__temperature_lag1",
+      "importance": 131.0
+    },
+    {
+      "feature": "num__humidity_lag2",
+      "importance": 108.0
+    }
+  ],
+  "feature_cols": [
+    "temperature",
+    "humidity",
+    "rainfall",
+    "wind_speed",
+    "crop_type",
+    "pesticide_usage",
+    "dayofyear",
+    "month",
+    "weekofyear",
+    "trap_count_lag1",
+    "trap_count_lag2",
+    "trap_count_lag3",
+    "temperature_lag1",
+    "temperature_lag2",
+    "temperature_lag3",
+    "humidity_lag1",
+    "humidity_lag2",
+    "humidity_lag3",
+    "rainfall_lag1",
+    "rainfall_lag2",
+    "rainfall_lag3",
+    "wind_speed_lag1",
+    "wind_speed_lag2",
+    "wind_speed_lag3",
+    "trap_count_roll3",
+    "trap_count_roll7",
+    "temperature_roll3",
+    "temperature_roll7",
+    "humidity_roll3",
+    "humidity_roll7",
+    "rainfall_roll3",
+    "rainfall_roll7",
+    "wind_speed_roll3",
+    "wind_speed_roll7"
+  ],
+  "target_col": "trap_count"
+}
